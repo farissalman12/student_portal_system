@@ -1,0 +1,211 @@
+@startuml Student Portal System Class Diagram
+
+' Define styles
+skinparam classAttributeIconSize 0
+skinparam classFontSize 12
+skinparam classFontName Arial
+
+' User class (Base class)
+class User {
+    - user_id: String
+    - username: String
+    - password: String
+    - name: String
+    - role: String
+    - created_at: String
+    - last_login: String
+    
+    + __init__(user_id, username, password, name, role)
+    + _hash_password(password): String
+    + verify_password(password): Boolean
+    + change_password(old_password, new_password): Boolean
+    + to_dict(): Dictionary
+    + from_dict(data): User
+}
+
+' Student class
+class Student {
+    - enrolled_courses: List<String>
+    - academic_records: List<Dictionary>
+    - cgpa_history: List<Float>
+    
+    + __init__(user_id, username, password, name)
+    + enroll_course(course_section): Boolean
+    + unenroll_course(course_section): Boolean
+    + add_academic_record(semester, cgpa): void
+    + get_cgpa_trend(): Tuple<List, List>
+    + plot_academic_performance(): void
+    + view_academic_records(): void
+    + to_dict(): Dictionary
+    + from_dict(data): Student
+}
+
+' Teacher class
+class Teacher {
+    - qualification: String
+    - contact: String
+    - salary: Float
+    - salary_slips: List<Dictionary>
+    - courses_teaching: List<String>
+    
+    + __init__(user_id, username, password, name)
+    + update_personal_info(name, qualification, contact): Boolean
+    + add_salary_slip(month, year, amount): void
+    + view_salary_slips(): void
+    + to_dict(): Dictionary
+    + from_dict(data): Teacher
+}
+
+' Admin class
+class Admin {
+    - system_logs: List<Dictionary>
+    
+    + __init__(user_id, username, password, name)
+    + add_system_log(action, details): void
+    + view_system_logs(): void
+    + to_dict(): Dictionary
+    + from_dict(data): Admin
+}
+
+' CourseSection class
+class CourseSection {
+    - course_id: String
+    - course_name: String
+    - teacher_id: String
+    - max_students: Integer
+    - enrolled_students: List<String>
+    - is_active: Boolean
+    
+    + __init__(course_id, course_name, teacher_id, max_students)
+    + add_student(student): Boolean
+    + remove_student(student): Boolean
+    + is_full(): Boolean
+    + get_enrollment_count(): Integer
+    + to_dict(): Dictionary
+    + from_dict(data): CourseSection
+}
+
+' PortalSystem class
+class PortalSystem {
+    - users: Dictionary<String, User>
+    - course_sections: Dictionary<String, CourseSection>
+    - current_user: User
+    - data_file: String
+    
+    + __init__()
+    + generate_user_id(role): String
+    + generate_password(): String
+    + register_student(username, name): Tuple<Student, String>
+    + register_teacher(username, name): Tuple<Teacher, String>
+    + login(username, password): Boolean
+    + logout(): void
+    + get_students(): List<Student>
+    + get_teachers(): List<Teacher>
+    + get_admins(): List<Admin>
+    + add_course_section(course_id, course_name, teacher_id): CourseSection
+    + get_course_sections(): List<CourseSection>
+    + get_system_statistics(): Dictionary
+    + save_data(): void
+    + load_data(): void
+    + initialize_default_data(): void
+}
+
+' Menu classes
+class StudentMenu {
+    - portal: PortalSystem
+    
+    + __init__(portal_system)
+    + show_menu(): void
+    + enroll_course(): void
+    + unenroll_course(): void
+    + view_enrolled_courses(): void
+    + view_teacher_profiles(): void
+    + change_password(): void
+}
+
+class TeacherMenu {
+    - portal: PortalSystem
+    
+    + __init__(portal_system)
+    + show_menu(): void
+    + update_personal_info(): void
+    + view_personal_info(): void
+    + change_password(): void
+}
+
+class AdminMenu {
+    - portal: PortalSystem
+    
+    + __init__(portal_system)
+    + show_menu(): void
+    + register_student(): void
+    + register_teacher(): void
+    + view_all_students(): void
+    + view_all_teachers(): void
+    + view_system_statistics(): void
+    + manage_course_sections(): void
+    + view_course_sections(): void
+    + add_course_section(): void
+    + change_password(): void
+}
+
+' Inheritance relationships
+User <|-- Student
+User <|-- Teacher
+User <|-- Admin
+
+' Composition relationships
+PortalSystem *-- User : manages
+PortalSystem *-- CourseSection : manages
+PortalSystem *-- StudentMenu : creates
+PortalSystem *-- TeacherMenu : creates
+PortalSystem *-- AdminMenu : creates
+
+' Association relationships
+Student ||--o{ CourseSection : enrolls in
+Teacher ||--o{ CourseSection : teaches
+Admin ||--o{ User : manages
+
+' Navigation relationships
+StudentMenu --> PortalSystem : uses
+TeacherMenu --> PortalSystem : uses
+AdminMenu --> PortalSystem : uses
+
+' Notes
+note right of User
+  Base class for all users
+  Implements password hashing
+  and common user functionality
+end note
+
+note right of Student
+  Can enroll/unenroll in courses
+  View academic records
+  Plot CGPA trends with matplotlib
+end note
+
+note right of Teacher
+  Can view salary slips
+  Update personal information
+  Manage course sections
+end note
+
+note right of Admin
+  Full system access
+  Can register users
+  View system logs and statistics
+end note
+
+note right of PortalSystem
+  Main system controller
+  Handles data persistence
+  Manages user sessions
+end note
+
+note right of CourseSection
+  Represents a course offering
+  Manages student enrollment
+  Has capacity limits
+end note
+
+@enduml 
