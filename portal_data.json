@@ -1,0 +1,706 @@
+{
+  "users": {
+    "ADM001": {
+      "user_id": "ADM001",
+      "username": "admin",
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "name": "System Administrator",
+      "role": "admin",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": "2025-08-02 14:16:23",
+      "system_logs": []
+    },
+    "STU001": {
+      "user_id": "STU001",
+      "username": "student1",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "John Doe",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": "2025-08-02 14:16:23",
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU002": {
+      "user_id": "STU002",
+      "username": "student2",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Jane Smith",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU003": {
+      "user_id": "STU003",
+      "username": "student3",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Mike Johnson",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU004": {
+      "user_id": "STU004",
+      "username": "student4",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Sarah Wilson",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU005": {
+      "user_id": "STU005",
+      "username": "student5",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "David Brown",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU006": {
+      "user_id": "STU006",
+      "username": "student6",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Emily Davis",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU007": {
+      "user_id": "STU007",
+      "username": "student7",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Chris Miller",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU008": {
+      "user_id": "STU008",
+      "username": "student8",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Lisa Garcia",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU009": {
+      "user_id": "STU009",
+      "username": "student9",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Tom Anderson",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "STU010": {
+      "user_id": "STU010",
+      "username": "student10",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Amy Taylor",
+      "role": "student",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "enrolled_courses": [],
+      "academic_records": [
+        {
+          "semester": "Semester 1",
+          "cgpa": 3.2,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 2",
+          "cgpa": 3.5,
+          "date": "2025-08-02"
+        },
+        {
+          "semester": "Semester 3",
+          "cgpa": 3.8,
+          "date": "2025-08-02"
+        }
+      ],
+      "cgpa_history": [
+        3.2,
+        3.5,
+        3.8
+      ]
+    },
+    "TCH001": {
+      "user_id": "TCH001",
+      "username": "teacher1",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Dr. Robert Wilson",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": "2025-08-02 14:16:23",
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH002": {
+      "user_id": "TCH002",
+      "username": "teacher2",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Prof. Mary Johnson",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH003": {
+      "user_id": "TCH003",
+      "username": "teacher3",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Dr. James Davis",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH004": {
+      "user_id": "TCH004",
+      "username": "teacher4",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Prof. Linda Brown",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH005": {
+      "user_id": "TCH005",
+      "username": "teacher5",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Dr. Michael Smith",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH006": {
+      "user_id": "TCH006",
+      "username": "teacher6",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Prof. Patricia Garcia",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH007": {
+      "user_id": "TCH007",
+      "username": "teacher7",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Dr. Richard Miller",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH008": {
+      "user_id": "TCH008",
+      "username": "teacher8",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Prof. Jennifer Taylor",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH009": {
+      "user_id": "TCH009",
+      "username": "teacher9",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Dr. Thomas Anderson",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    },
+    "TCH010": {
+      "user_id": "TCH010",
+      "username": "teacher10",
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "name": "Prof. Nancy Martinez",
+      "role": "teacher",
+      "created_at": "2025-08-02 14:03:33",
+      "last_login": null,
+      "qualification": "",
+      "contact": "",
+      "salary": 0,
+      "salary_slips": [
+        {
+          "month": "January",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "February",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        },
+        {
+          "month": "March",
+          "year": 2024,
+          "amount": 5000.0,
+          "date": "2025-08-02"
+        }
+      ],
+      "courses_teaching": []
+    }
+  },
+  "course_sections": {
+    "CS101": {
+      "course_id": "CS101",
+      "course_name": "Introduction to Computer Science",
+      "teacher_id": "TCH001",
+      "max_students": 30,
+      "enrolled_students": [],
+      "is_active": true
+    },
+    "MATH201": {
+      "course_id": "MATH201",
+      "course_name": "Calculus I",
+      "teacher_id": "TCH002",
+      "max_students": 30,
+      "enrolled_students": [],
+      "is_active": true
+    },
+    "ENG101": {
+      "course_id": "ENG101",
+      "course_name": "English Composition",
+      "teacher_id": "TCH003",
+      "max_students": 30,
+      "enrolled_students": [],
+      "is_active": true
+    },
+    "PHY101": {
+      "course_id": "PHY101",
+      "course_name": "Physics I",
+      "teacher_id": "TCH004",
+      "max_students": 30,
+      "enrolled_students": [],
+      "is_active": true
+    },
+    "CHEM101": {
+      "course_id": "CHEM101",
+      "course_name": "Chemistry I",
+      "teacher_id": "TCH005",
+      "max_students": 30,
+      "enrolled_students": [],
+      "is_active": true
+    }
+  }
+}
