@@ -242,3 +242,5 @@ Potential improvements could include:
 ## License
 
 This project is created for educational purposes as part of an AI assignment.
+
+**By Faris Salman and Muzammil Abbas**
